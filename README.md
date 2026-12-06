@@ -6,7 +6,11 @@ Course project for the CMPT455 - Data Mining class at SFU.
 
 ## Running on Google Colab
 
-TODO
+Open any notebook below, then click **Runtime** --> **Run all**. Each notebook runs on its own, downloading the dataset and running preprocessing first if needed.
+
+- [preprocessing.ipynb](https://colab.research.google.com/github/ZSchuler/traffic-accident-severity-predictor/blob/main/preprocessing.ipynb)
+- [clustering.ipynb](https://colab.research.google.com/github/ZSchuler/traffic-accident-severity-predictor/blob/main/clustering.ipynb)
+- [classifier.ipynb](https://colab.research.google.com/github/ZSchuler/traffic-accident-severity-predictor/blob/main/classifier.ipynb)
 
 ## Running Locally
 
